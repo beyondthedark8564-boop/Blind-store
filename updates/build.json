@@ -1,7 +1,13 @@
 {
-  "version": "34",
-  "build": 34,
+  "version": "37",
+  "build": 37,
+  "buildNumber": 37,
+  "date": "2026-12-27",
+  "title": "Blind Store",
+  "note": "The store now updates itself: it downloads the new main.lua, writes it over its own tool file and reloads. The check runs by itself when the store opens and stays invisible when there is nothing new.",
+  "notes": "The store now updates itself: it downloads the new main.lua, writes it over its own tool file and reloads. The check runs by itself when the store opens and stays invisible when there is nothing new.",
+  "files": ["BlindStore_37.xpk", "main.lua"],
   "main": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/main.lua",
-  "xpk": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_34.xpk",
-  "note": "The update is shown inside the store's own window, so nothing closes and the update runs."
+  "xpk": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_37.xpk",
+  "sha256": "6e3b1576e99a3ba3d0372443d5a0f0e20d24a3453210bfd6d42bb853bd73faa8"
 }
