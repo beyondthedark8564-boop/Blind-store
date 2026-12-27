@@ -1,11 +1,11 @@
 {
-  "build": 38,
-  "version": "1.0",
+  "build": 39,
+  "version": "1.1",
   "date": "2026-12-27",
-  "title": "Blind Store",
-  "note": "Once the package path hands the new file to Jieshuo, the store closes itself so the import sheet is clear. The self update path is unchanged and closes nothing. The update file now also accepts buildNumber and notes.",
+  "title": "Blind Store 1.1",
+  "note": "Back to how the extension worked. The update system, the My downloads screen and the Continue row are gone. An item opens its own window with Download, progress and Open, and Open closes the store behind the file.",
   "main": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/main.lua",
-  "xpk": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_38.xpk",
-  "sha256": "5bcdd69248ed2d1461ca689a8265195f74c839e260095750563b70150712f805",
-  "files": ["BlindStore_38.xpk", "main.lua"]
+  "xpk": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_39.xpk",
+  "sha256": "a4c225bebdac922be963c8fcc8a9526bcb0f78678705c01bd2dc8189b4e156d2",
+  "files": ["BlindStore_39.xpk", "main.lua"]
 }
