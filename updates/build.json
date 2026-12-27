@@ -1,1 +1,7 @@
-{"version":"22","build":22,"main":"https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/main.lua","xpk":"https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_22.xpk","note":"Blind Store is now a Jieshuo tool, so its own file can update itself."}
+{
+  "version": "28",
+  "build": 28,
+  "main": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/main.lua",
+  "xpk": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_28.xpk",
+  "note": "Downloaded files moved to a My downloads button, so the store screen is only the sections."
+}
