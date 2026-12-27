@@ -1,7 +1,7 @@
 {
-  "version": "33",
-  "build": 33,
+  "version": "34",
+  "build": 34,
   "main": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/main.lua",
-  "xpk": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_33.xpk",
-  "note": "Opening an item works again, the store window still closes before an update is shown, and Later brings it back."
+  "xpk": "https://raw.githubusercontent.com/beyondthedark8564-boop/Blind-store/main/updates/BlindStore_34.xpk",
+  "note": "The update is shown inside the store's own window, so nothing closes and the update runs."
 }
